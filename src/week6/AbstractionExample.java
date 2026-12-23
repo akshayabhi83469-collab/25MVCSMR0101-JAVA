@@ -4,6 +4,10 @@ package week6;
 
 abstract class Varun {
     abstract void carEngine();
+
+    void brake() {
+        System.out.println("i know brakes");
+    }
 }
 
 class Basvaraj extends Varun {
