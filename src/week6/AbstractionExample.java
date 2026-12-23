@@ -24,6 +24,7 @@ public class AbstractionExample {
 
         Varun obj = new Basvaraj();
         obj.carEngine();
+        obj.brake();
 
     }
 }
