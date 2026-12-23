@@ -3,6 +3,10 @@ package week6;
 abstract class VijayShanker {
     abstract void helicopterShot();
 
+    void flick(){
+        System.out.println("i know flick");
+    }
+
 }
 
 class Dhoni extends VijayShanker {
@@ -18,6 +22,7 @@ public class CricketExample {
     public static void main(String[] args) {
         VijayShanker obj = new Dhoni();
         obj.helicopterShot();
+        obj.flick();
 
     }
 }

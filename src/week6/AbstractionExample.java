@@ -35,4 +35,8 @@ Abstraction - 2 types
 2.interface
 
 hiding implementation,showing only essential parts
+
+Note:
+if there is 1 abstract class or 1 interface
+there should be atleast 1 class which implement it
  */
