@@ -1,6 +1,5 @@
 package week6;
 
-import javax.print.DocFlavor;
 
 abstract class Vehicle {
     String name;
